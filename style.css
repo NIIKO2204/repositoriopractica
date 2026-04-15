@@ -1,0 +1,42 @@
+body{display: grid;
+height: 100vh;
+grid-template-columns: 60% 40%;
+grid-template-rows: 25% 15% 25% 25% 25% 25% ;
+background-color: green;}
+
+body *{border: 1px solid black;}
+
+nav{grid-column: 1/3;}
+
+#h1{grid-column: 1/3;
+background-color: rgb(146, 127, 255);
+text-align: center;}
+
+#sec1{grid-column-start: 1;
+grid-row: 3/5;
+background-color: aquamarine;}
+
+#sec2{grid-row: 3/4;
+background-color: blueviolet;}
+
+
+#sec4{grid-column-start: 2;
+grid-row: 3/5; 
+background-color: crimson;
+text-align: center;}
+
+#img1{width: 50%;
+height: 100%;
+object-fit: cover;}
+
+#img2{width: 60%;
+height: 100%;
+object-fit: cover;}
+
+#sec5{grid-column: 1/3;}
+
+#img3{width: 100%;
+height: 100%;
+object-fit: cover;}
+
+footer{grid-column: 1/3;}
